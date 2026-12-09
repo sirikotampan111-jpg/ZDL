@@ -47,3 +47,7 @@ agent-ctx/
 verification-*
 .env*
 tool-results/
+
+# sandbox skill files — bukan bagian website
+skills/
+tool-results/
