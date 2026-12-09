@@ -14,13 +14,13 @@ export const site = {
     "ZDL (Zheng Digital Lab) adalah digital development studio yang membantu bisnis membangun website, aplikasi, sistem internal, automation, dan digital presence yang siap mendukung pertumbuhan bisnis.",
   whatsapp: {
     /** Nomor lokal untuk tampilan */
-    display: "0899-7374-5596",
+    display: "0889-7374-5596",
     /** Format internasional tanpa + dan tanpa 0 depan */
-    intl: "6289973745596",
+    intl: "6288973745596",
     defaultMessage:
       "Halo ZDL, saya ingin konsultasi mengenai pengembangan website/aplikasi untuk bisnis saya.",
   },
-  email: "hello@zdl.my.id",
+  email: "zhengdigitalstudio@gmail.com",
   location: {
     city: "Tangerang",
     region: "Banten",
